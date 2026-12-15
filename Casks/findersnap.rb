@@ -1,6 +1,6 @@
 cask "findersnap" do
-  version "1.0.8"
-  sha256 "12fad9e5dd92d73a52e7b08a66294d088aecb50613cc93f739e2479cdf5607ad"
+  version "1.0.9"
+  sha256 "dc2d017db30eb7ea51e050fff1b220a447f2ed80de0171aff50bb2a77929db8f"
 
   url "https://github.com/LZhenHong/FinderSnap/releases/download/#{version}/FinderSnap-#{version}.zip"
   name "FinderSnap"
