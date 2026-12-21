@@ -1,6 +1,6 @@
 cask "virtual-location" do
-  version "1.0.0,2611101002"
-  sha256 "674afd240613f49f1720eaf1f6383a63ade484626317c24ed56e52272f7da7df"
+  version "1.0.1,2612211445"
+  sha256 "079a1c2daff082f382ab3fdc897a77943418da20a4bd00baa2709aa560af5b2c"
 
   url "https://github.com/LZhenHong/homebrew-tap/releases/download/virtual-location-v#{version.csv.first}-#{version.csv.second}/VirtualLocation-#{version.csv.first}-#{version.csv.second}.dmg"
   name "VirtualLocation"
@@ -13,6 +13,7 @@ cask "virtual-location" do
   end
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :tahoe
 
   app "VirtualLocation.app"
