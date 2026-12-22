@@ -1,6 +1,6 @@
 cask "virtual-location" do
-  version "1.0.1,2612211445"
-  sha256 "079a1c2daff082f382ab3fdc897a77943418da20a4bd00baa2709aa560af5b2c"
+  version "1.0.1,2612221749"
+  sha256 "df030d42d76f6dfb259d80b2dfdf7005d4ec06588bfe0605ceac61affd6629bc"
 
   url "https://github.com/LZhenHong/homebrew-tap/releases/download/virtual-location-v#{version.csv.first}-#{version.csv.second}/VirtualLocation-#{version.csv.first}-#{version.csv.second}.dmg"
   name "VirtualLocation"
