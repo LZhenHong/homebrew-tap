@@ -1,6 +1,6 @@
 cask "vibedrafts" do
-  version "0.0.1-rc.18"
-  sha256 "bf1795801c1e1f2f7d7909e840681eb2192c2bc93e869012570b5d041ad7d648"
+  version "0.0.1-rc.19"
+  sha256 "59b8c387c20c830fed328fedf8db4ee684100848954e3910358177cadb7827b2"
 
   url "https://github.com/LZhenHong/homebrew-tap/releases/download/vibedrafts-v#{version}/VibeDrafts-v#{version}.zip"
   name "VibeDrafts"
